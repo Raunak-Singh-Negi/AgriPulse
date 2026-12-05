@@ -1,54 +1,54 @@
 #  Agri-Price daily smart Dashboard
-> **Status:** Operational | **Data Snapshot:** December 03, 2026
+> **Status:** Operational | **Data Snapshot:** December 04, 2026
 
 This automated engine tracks wholesale prices across India and uses Machine Learning to forecast short-term price momentum.
 
-> **National Average Inflation:** 30-Day: +1.46% | 7-Day: -0.07% | 24-Hour: +0.07%
+> **National Average Inflation:** 30-Day: +1.08% | 7-Day: +0.04% | 24-Hour: +0.21%
 
 ##  Price Momentum & Forecasts
 | S.No | Commodity | 1-Month Trend | 1-Week Trend | Price Difference | Tomorrow (Forecast) |
 |---|---|---|---|---|---|
-| 1 | **Atta (Wheat)** | -0.05% | -0.36% | ₹36.54 | -₹0.34 |
-| 2 | **Bajra (whole)** | -0.86% | -0.13% | ₹48.70 | -₹0.68 |
-| 3 | **Banana** | -1.13% | -0.55% | ₹56.36 | -₹1.56 |
-| 4 | **Besan** | +0.38% | -0.20% | ₹61.33 | -₹0.96 |
-| 5 | **Black Pepper (whole)** | -0.07% | -0.14% | ₹26.33 | -₹0.07 |
-| 6 | **Brinjal** | -1.05% | -1.01% | ₹142.59 | -₹0.81 |
-| 7 | **Broken Rice** | -2.18% | -0.26% | ₹43.00 | -₹1.14 |
-| 8 | **Butter (Pasteurised)** | +0.75% | +0.29% | ₹12.27 | -₹0.05 |
-| 9 | **Coriander (whole)** | +2.07% | -0.63% | ₹49.67 | +₹0.56 |
-| 10 | **Cummin Seed (whole)** | -0.01% | -0.44% | ₹44.42 | -₹0.80 |
-| 11 | **Desi Ghee** | +3.11% | -1.19% | ₹184.14 | -₹1.09 |
-| 12 | **Eggs** | +1.37% | +0.16% | ₹49.92 | -₹0.72 |
-| 13 | **Garlic** | -0.16% | -1.51% | ₹60.75 | -₹0.37 |
-| 14 | **Ginger** | -3.62% | -1.94% | ₹66.00 | -₹0.44 |
-| 15 | **Gram Dal** | +1.50% | -0.26% | ₹40.86 | -₹0.62 |
-| 16 | **Groundnut Oil (Packed)** | +9.30% | -0.66% | ₹229.50 | +₹1.01 |
-| 17 | **Gur** | +0.99% | -0.44% | ₹62.93 | +₹0.02 |
-| 18 | **Jowar (whole)** | -2.22% | -1.77% | ₹37.00 | -₹0.49 |
-| 19 | **Maida (wheat)** | -0.54% | +0.26% | ₹38.49 | -₹0.62 |
-| 20 | **Masoor Dal** | -0.65% | -0.24% | ₹44.24 | -₹1.04 |
-| 21 | **Milk @** | +0.45% | -0.19% | ₹36.35 | -₹0.58 |
-| 22 | **Moong Dal** | -0.07% | -0.17% | ₹26.83 | -₹0.35 |
-| 23 | **Mustard Oil (Packed)** | +2.28% | +0.11% | ₹87.87 | +₹0.42 |
-| 24 | **Onion** | -2.98% | -3.81% | ₹52.22 | -₹0.39 |
-| 25 | **Palm Oil (Packed)** | +1.37% | -0.63% | ₹179.00 | +₹0.55 |
-| 26 | **Potato** | -1.30% | -1.52% | ₹30.48 | -₹0.69 |
-| 27 | **Ragi (whole)** | +1.11% | -0.69% | ₹70.60 | +₹0.36 |
-| 28 | **Red Chillies (whole)** | -1.44% | -2.18% | ₹22.96 | +₹0.04 |
-| 29 | **Rice** | -0.70% | -1.24% | ₹32.38 | +₹0.06 |
-| 30 | **Salt Pack (Iodised)** | -0.25% | +0.32% | ₹21.07 | +₹0.18 |
-| 31 | **Soya Oil (Packed)** | +0.02% | -0.33% | ₹161.64 | -₹0.90 |
-| 32 | **Sugar** | +1.69% | +0.54% | ₹19.51 | -₹0.30 |
-| 33 | **Suji (whole)** | +0.04% | -0.18% | ₹52.94 | -₹0.46 |
-| 34 | **Sunflower Oil (Packed)** | -1.99% | +0.37% | ₹464.29 | -₹7.19 |
-| 35 | **Tea Loose** | +0.55% | -1.27% | ₹425.00 | -₹8.20 |
-| 36 | **Tomato** | -2.34% | -1.81% | ₹76.51 | -₹1.04 |
-| 37 | **Tur/Arhar Dal** | +2.49% | +0.34% | ₹144.50 | +₹0.19 |
-| 38 | **Turmeric (powder)** | +0.27% | +0.95% | ₹11.20 | -₹0.17 |
-| 39 | **Urad Dal** | +0.56% | -0.37% | ₹46.04 | -₹0.01 |
-| 40 | **Vanaspati (Packed)** | -0.15% | -0.52% | ₹83.30 | -₹1.07 |
-| 41 | **Wheat** | -0.52% | -0.88% | ₹20.53 | -₹0.20 |
+| 1 | **Atta (Wheat)** | +1.07% | +1.22% | ₹36.57 | -₹0.65 |
+| 2 | **Bajra (whole)** | +1.23% | +0.68% | ₹48.01 | -₹0.62 |
+| 3 | **Banana** | -1.28% | -0.22% | ₹58.87 | -₹1.15 |
+| 4 | **Besan** | +1.13% | +0.04% | ₹57.67 | -₹0.93 |
+| 5 | **Black Pepper (whole)** | +0.95% | +0.23% | ₹27.05 | -₹0.27 |
+| 6 | **Brinjal** | +0.69% | -3.39% | ₹142.33 | -₹0.04 |
+| 7 | **Broken Rice** | +0.22% | -0.58% | ₹42.90 | -₹0.71 |
+| 8 | **Butter (Pasteurised)** | +1.65% | +0.58% | ₹11.92 | -₹0.19 |
+| 9 | **Coriander (whole)** | +3.21% | +2.26% | ₹51.40 | -₹0.37 |
+| 10 | **Cummin Seed (whole)** | +0.42% | +0.26% | ₹45.00 | -₹0.75 |
+| 11 | **Desi Ghee** | +0.91% | -0.70% | ₹183.78 | -₹5.49 |
+| 12 | **Eggs** | +1.21% | -0.72% | ₹55.00 | -₹0.10 |
+| 13 | **Garlic** | +0.71% | -1.02% | ₹60.89 | -₹0.28 |
+| 14 | **Ginger** | -3.55% | -0.66% | ₹64.42 | -₹0.21 |
+| 15 | **Gram Dal** | +2.18% | -0.18% | ₹41.86 | -₹0.58 |
+| 16 | **Groundnut Oil (Packed)** | +2.49% | -0.40% | ₹235.00 | +₹1.83 |
+| 17 | **Gur** | +1.32% | -0.49% | ₹61.36 | +₹0.04 |
+| 18 | **Jowar (whole)** | -1.14% | -2.70% | ₹35.60 | -₹0.41 |
+| 19 | **Maida (wheat)** | +1.04% | -0.47% | ₹38.48 | -₹0.40 |
+| 20 | **Masoor Dal** | +0.07% | -0.79% | ₹40.66 | -₹0.59 |
+| 21 | **Milk @** | +0.60% | -0.38% | ₹36.34 | -₹0.11 |
+| 22 | **Moong Dal** | +0.59% | +0.19% | ₹27.00 | -₹0.62 |
+| 23 | **Mustard Oil (Packed)** | +3.27% | +0.70% | ₹88.80 | +₹0.20 |
+| 24 | **Onion** | -2.87% | -3.08% | ₹52.43 | -₹0.66 |
+| 25 | **Palm Oil (Packed)** | -1.55% | -0.76% | ₹180.00 | +₹0.90 |
+| 26 | **Potato** | -0.99% | -0.61% | ₹27.91 | -₹0.76 |
+| 27 | **Ragi (whole)** | +1.48% | -0.56% | ₹72.50 | +₹0.26 |
+| 28 | **Red Chillies (whole)** | -1.00% | -1.19% | ₹28.31 | -₹0.11 |
+| 29 | **Rice** | -0.20% | -1.01% | ₹32.53 | -₹0.12 |
+| 30 | **Salt Pack (Iodised)** | +1.22% | +1.14% | ₹22.40 | -₹0.03 |
+| 31 | **Soya Oil (Packed)** | +0.41% | -2.19% | ₹164.00 | +₹0.63 |
+| 32 | **Sugar** | +2.09% | +0.39% | ₹24.18 | -₹0.14 |
+| 33 | **Suji (whole)** | +2.03% | +2.14% | ₹52.92 | -₹0.95 |
+| 34 | **Sunflower Oil (Packed)** | -1.13% | +0.03% | ₹469.87 | -₹5.51 |
+| 35 | **Tea Loose** | -0.88% | +0.72% | ₹427.58 | -₹8.54 |
+| 36 | **Tomato** | -1.99% | -2.28% | ₹76.40 | -₹0.45 |
+| 37 | **Tur/Arhar Dal** | +2.81% | +0.23% | ₹151.50 | -₹0.06 |
+| 38 | **Turmeric (powder)** | +2.02% | +1.46% | ₹12.60 | -₹0.12 |
+| 39 | **Urad Dal** | +1.06% | -0.09% | ₹45.46 | -₹0.32 |
+| 40 | **Vanaspati (Packed)** | -0.08% | -0.60% | ₹83.08 | -₹0.56 |
+| 41 | **Wheat** | +0.47% | +0.83% | ₹28.20 | -₹0.73 |
 
 
 ##  Visual Trends
@@ -74,47 +74,47 @@ This automated engine tracks wholesale prices across India and uses Machine Lear
 
 | S.No | Commodity | Highest Price | Lowest Price | Today (Predicted) | Average |
 |---|---|---|---|---|---|
-| 1 | **Atta (Wheat)** | ₹71.00 (Andaman an) | ₹34.46 (Uttar Prad) | **₹43.09** | ₹43.13 |
-| 2 | **Bajra (whole)** | ₹79.20 (Tripura) | ₹30.50 (Haryana) | **₹45.99** | ₹46.69 |
-| 3 | **Banana** | ₹93.50 (Ladakh) | ₹37.14 (Madhya Pra) | **₹53.97** | ₹55.46 |
-| 4 | **Besan** | ₹142.33 (Andaman an) | ₹81.00 (Manipur) | **₹102.14** | ₹102.92 |
-| 5 | **Black Pepper (whole)** | ₹108.00 (DNH and DD) | ₹81.67 (Assam) | **₹91.98** | ₹91.82 |
-| 6 | **Brinjal** | ₹173.33 (Andaman an) | ₹30.74 (Madhya Pra) | **₹50.46** | ₹50.38 |
-| 7 | **Broken Rice** | ₹68.00 (Andaman an) | ₹25.00 (Jharkhand) | **₹39.72** | ₹40.63 |
-| 8 | **Butter (Pasteurised)** | ₹69.56 (Karnataka) | ₹57.29 (Chhattisga) | **₹62.12** | ₹62.32 |
-| 9 | **Coriander (whole)** | ₹84.50 (Mizoram) | ₹34.83 (Gujarat) | **₹51.20** | ₹50.31 |
-| 10 | **Cummin Seed (whole)** | ₹78.75 (Mizoram) | ₹34.33 (Manipur) | **₹43.38** | ₹43.86 |
-| 11 | **Desi Ghee** | ₹837.69 (Karnataka) | ₹653.55 (Rajasthan) | **₹720.50** | ₹719.22 |
-| 12 | **Eggs** | ₹124.00 (Andaman an) | ₹74.08 (Gujarat) | **₹87.56** | ₹88.33 |
-| 13 | **Garlic** | ₹93.33 (Andaman an) | ₹32.58 (Bihar) | **₹49.95** | ₹49.76 |
-| 14 | **Ginger** | ₹89.00 (Andaman an) | ₹23.00 (Uttarakhan) | **₹34.33** | ₹34.53 |
-| 15 | **Gram Dal** | ₹126.00 (Ladakh) | ₹85.14 (Chhattisga) | **₹99.45** | ₹99.70 |
-| 16 | **Groundnut Oil (Packed)** | ₹304.00 (Andaman an) | ₹74.50 (Ladakh) | **₹206.43** | ₹205.51 |
-| 17 | **Gur** | ₹120.50 (Mizoram) | ₹57.57 (Chhattisga) | **₹72.19** | ₹71.83 |
-| 18 | **Jowar (whole)** | ₹65.00 (Ladakh) | ₹28.00 (Arunachal ) | **₹48.28** | ₹48.19 |
-| 19 | **Maida (wheat)** | ₹74.67 (Andaman an) | ₹36.18 (Bihar) | **₹45.35** | ₹45.62 |
-| 20 | **Masoor Dal** | ₹124.50 (Ladakh) | ₹80.26 (Odisha) | **₹93.62** | ₹94.53 |
-| 21 | **Milk @** | ₹81.88 (Mizoram) | ₹45.53 (Tamil Nadu) | **₹64.90** | ₹65.47 |
-| 22 | **Moong Dal** | ₹135.50 (Mizoram) | ₹108.67 (Gujarat) | **₹118.81** | ₹118.79 |
-| 23 | **Mustard Oil (Packed)** | ₹255.73 (Kerala) | ₹167.86 (Nagaland) | **₹224.11** | ₹223.28 |
-| 24 | **Onion** | ₹96.00 (Andaman an) | ₹43.78 (Madhya Pra) | **₹56.22** | ₹55.85 |
-| 25 | **Palm Oil (Packed)** | ₹200.67 (Andaman an) | ₹21.67 (Arunachal ) | **₹141.67** | ₹140.66 |
-| 26 | **Potato** | ₹46.00 (Ladakh) | ₹15.52 (West Benga) | **₹24.38** | ₹24.64 |
-| 27 | **Ragi (whole)** | ₹100.00 (Mizoram) | ₹29.40 (Manipur) | **₹56.40** | ₹56.25 |
-| 28 | **Red Chillies (whole)** | ₹47.50 (Mizoram) | ₹24.54 (Andhra Pra) | **₹33.51** | ₹33.08 |
-| 29 | **Rice** | ₹69.13 (Karnataka) | ₹36.75 (Meghalaya) | **₹49.12** | ₹48.82 |
-| 30 | **Salt Pack (Iodised)** | ₹32.67 (DNH and DD) | ₹11.60 (Tripura) | **₹23.98** | ₹23.97 |
-| 31 | **Soya Oil (Packed)** | ₹220.00 (Ladakh) | ₹58.36 (Tamil Nadu) | **₹163.85** | ₹165.08 |
-| 32 | **Sugar** | ₹75.33 (Andaman an) | ₹55.82 (Telangana) | **₹62.39** | ₹62.82 |
-| 33 | **Suji (whole)** | ₹91.67 (Andaman an) | ₹38.73 (Bihar) | **₹51.91** | ₹51.89 |
-| 34 | **Sunflower Oil (Packed)** | ₹645.00 (Ladakh) | ₹180.71 (Madhya Pra) | **₹204.51** | ₹210.54 |
-| 35 | **Tea Loose** | ₹645.00 (Ladakh) | ₹220.00 (Delhi) | **₹289.95** | ₹297.99 |
-| 36 | **Tomato** | ₹101.67 (Andaman an) | ₹25.16 (Madhya Pra) | **₹42.82** | ₹43.42 |
-| 37 | **Tur/Arhar Dal** | ₹166.00 (Andaman an) | ₹21.50 (Sikkim) | **₹137.42** | ₹137.38 |
-| 38 | **Turmeric (powder)** | ₹25.50 (Mizoram) | ₹14.30 (Odisha) | **₹17.84** | ₹17.95 |
-| 39 | **Urad Dal** | ₹155.33 (Andaman an) | ₹109.29 (Chhattisga) | **₹132.52** | ₹132.13 |
-| 40 | **Vanaspati (Packed)** | ₹234.00 (Andaman an) | ₹150.70 (Andhra Pra) | **₹179.80** | ₹179.68 |
-| 41 | **Wheat** | ₹49.36 (Kerala) | ₹28.83 (Uttar Prad) | **₹38.14** | ₹37.96 |
+| 1 | **Atta (Wheat)** | ₹71.00 (Andaman an) | ₹34.43 (Uttar Prad) | **₹42.79** | ₹43.88 |
+| 2 | **Bajra (whole)** | ₹79.20 (Tripura) | ₹31.19 (Rajasthan) | **₹46.01** | ₹47.01 |
+| 3 | **Banana** | ₹96.00 (Ladakh) | ₹37.13 (Madhya Pra) | **₹53.90** | ₹55.64 |
+| 4 | **Besan** | ₹141.67 (Andaman an) | ₹84.00 (Manipur) | **₹101.96** | ₹103.60 |
+| 5 | **Black Pepper (whole)** | ₹108.00 (DNH and DD) | ₹80.95 (Assam) | **₹91.75** | ₹92.21 |
+| 6 | **Brinjal** | ₹172.33 (Andaman an) | ₹30.00 (Haryana) | **₹49.57** | ₹49.94 |
+| 7 | **Broken Rice** | ₹68.00 (Andaman an) | ₹25.10 (Bihar) | **₹39.49** | ₹40.55 |
+| 8 | **Butter (Pasteurised)** | ₹69.59 (Karnataka) | ₹57.67 (Gujarat) | **₹62.26** | ₹62.63 |
+| 9 | **Coriander (whole)** | ₹86.40 (Mizoram) | ₹35.00 (Gujarat) | **₹50.88** | ₹51.16 |
+| 10 | **Cummin Seed (whole)** | ₹80.00 (Ladakh) | ₹35.00 (Manipur) | **₹43.05** | ₹43.92 |
+| 11 | **Desi Ghee** | ₹837.78 (Karnataka) | ₹654.00 (Rajasthan) | **₹718.14** | ₹724.85 |
+| 12 | **Eggs** | ₹124.00 (Andaman an) | ₹69.00 (Puducherry) | **₹87.61** | ₹87.79 |
+| 13 | **Garlic** | ₹93.33 (Andaman an) | ₹32.44 (Bihar) | **₹49.39** | ₹49.83 |
+| 14 | **Ginger** | ₹89.67 (Andaman an) | ₹25.25 (Uttarakhan) | **₹34.09** | ₹34.39 |
+| 15 | **Gram Dal** | ₹130.00 (Ladakh) | ₹88.14 (Chhattisga) | **₹99.08** | ₹100.06 |
+| 16 | **Groundnut Oil (Packed)** | ₹304.00 (Andaman an) | ₹69.00 (Ladakh) | **₹206.52** | ₹204.49 |
+| 17 | **Gur** | ₹120.50 (Mizoram) | ₹59.14 (Chhattisga) | **₹71.84** | ₹71.86 |
+| 18 | **Jowar (whole)** | ₹61.60 (Assam) | ₹26.00 (Arunachal ) | **₹47.70** | ₹48.09 |
+| 19 | **Maida (wheat)** | ₹74.67 (Andaman an) | ₹36.19 (Bihar) | **₹44.99** | ₹45.69 |
+| 20 | **Masoor Dal** | ₹121.20 (Tripura) | ₹80.54 (Bihar) | **₹93.49** | ₹94.42 |
+| 21 | **Milk @** | ₹81.88 (Mizoram) | ₹45.54 (Tamil Nadu) | **₹64.89** | ₹65.12 |
+| 22 | **Moong Dal** | ₹135.25 (Mizoram) | ₹108.25 (Gujarat) | **₹118.44** | ₹119.36 |
+| 23 | **Mustard Oil (Packed)** | ₹255.73 (Kerala) | ₹166.93 (Nagaland) | **₹223.70** | ₹224.04 |
+| 24 | **Onion** | ₹96.00 (Andaman an) | ₹43.57 (Madhya Pra) | **₹55.46** | ₹56.11 |
+| 25 | **Palm Oil (Packed)** | ₹201.33 (Andaman an) | ₹21.33 (Arunachal ) | **₹141.22** | ₹140.49 |
+| 26 | **Potato** | ₹43.33 (Andaman an) | ₹15.42 (Assam) | **₹23.95** | ₹25.02 |
+| 27 | **Ragi (whole)** | ₹100.00 (Mizoram) | ₹27.50 (Manipur) | **₹56.60** | ₹55.97 |
+| 28 | **Red Chillies (whole)** | ₹53.00 (Ladakh) | ₹24.69 (Andhra Pra) | **₹33.11** | ₹32.96 |
+| 29 | **Rice** | ₹69.09 (Karnataka) | ₹36.56 (Meghalaya) | **₹48.88** | ₹48.89 |
+| 30 | **Salt Pack (Iodised)** | ₹34.00 (Haryana) | ₹11.60 (Tripura) | **₹24.15** | ₹24.23 |
+| 31 | **Soya Oil (Packed)** | ₹220.00 (Ladakh) | ₹56.00 (Puducherry) | **₹164.17** | ₹162.23 |
+| 32 | **Sugar** | ₹80.00 (Ladakh) | ₹55.82 (Telangana) | **₹62.52** | ₹62.71 |
+| 33 | **Suji (whole)** | ₹91.67 (Andaman an) | ₹38.75 (Bihar) | **₹51.43** | ₹53.23 |
+| 34 | **Sunflower Oil (Packed)** | ₹650.00 (Ladakh) | ₹180.13 (Madhya Pra) | **₹203.35** | ₹210.37 |
+| 35 | **Tea Loose** | ₹650.00 (Ladakh) | ₹222.42 (Gujarat) | **₹289.79** | ₹301.18 |
+| 36 | **Tomato** | ₹101.67 (Andaman an) | ₹25.27 (Madhya Pra) | **₹42.38** | ₹43.06 |
+| 37 | **Tur/Arhar Dal** | ₹173.00 (Ladakh) | ₹21.50 (Sikkim) | **₹137.57** | ₹137.85 |
+| 38 | **Turmeric (powder)** | ₹27.17 (Mizoram) | ₹14.57 (Odisha) | **₹17.78** | ₹17.96 |
+| 39 | **Urad Dal** | ₹155.17 (Sikkim) | ₹109.71 (Chhattisga) | **₹132.11** | ₹132.72 |
+| 40 | **Vanaspati (Packed)** | ₹234.00 (Andaman an) | ₹150.92 (Andhra Pra) | **₹178.61** | ₹179.60 |
+| 41 | **Wheat** | ₹57.00 (Puducherry) | ₹28.80 (Uttar Prad) | **₹37.76** | ₹38.80 |
 
 
 </details>
